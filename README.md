@@ -126,5 +126,14 @@ Asset Credits
 The project includes icon assets identified in the supplied archive as Icons8 assets. See Icons8 for attribution and licensing requirements. Third-party assets remain subject to their respective terms.
 
 
+## Business Insights Report
+
+A detailed business analysis covering sales performance,
+profitability, customer behaviour, year-over-year comparisons,
+and actionable business recommendations.
+
+[Download Business Insights Report (PDF)](Documentation/Business_Insights.pdf)
+
+
 Author
 Mihir Kataria — Aspiring Data Analyst
